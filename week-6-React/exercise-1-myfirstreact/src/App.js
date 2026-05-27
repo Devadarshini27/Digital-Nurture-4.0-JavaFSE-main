@@ -1,7 +1,7 @@
 function App() {
   return (
     <div className="App">
-    <h1>Welcome the first session of React</h1>
+    <h1>Welcome to the first session of React</h1>
     </div>
   );
 }

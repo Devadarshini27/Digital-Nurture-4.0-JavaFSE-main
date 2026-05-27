@@ -7,7 +7,7 @@ function App() {
 
   return (
     <div className="App">
-      <h1>Welcome to Cricket App</h1>
+      <h1>Welcome to the Cricket App</h1>
       {flag ? <ListOfPlayers /> : <IndianPlayers />}
     </div>
   );
